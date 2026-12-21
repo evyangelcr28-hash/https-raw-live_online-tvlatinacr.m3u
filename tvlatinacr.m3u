@@ -19,7 +19,8 @@ http://181.78.8.199:8000/play/a0cu/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE1s1wItfF2mKrqm1pHUYoN0r8HAKm8ZOppZl9MRWKtLBDhDH7uIQkztAE&s=10",SUPERCABLETV FHD
 http://191.102.39.254:5000/live/5up3r5/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/q-ImVW8iRNA/maxresdefault.jpg",AMC SERIES HD 
-http://138.121.15.230:9002/AMC/index.m3u8
+#http://138.121.15.230:9002/AMC/index.m3u8
+http://45.171.64.30:6060/play/a005/index.m3u8
 #EXTINF:-1 tvg-logo="",
 
 #EXTINF:-1 tvg-logo="",
