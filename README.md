@@ -1,2 +1,4 @@
-# https-raw-live_online-tvlatinacr.m3u
-tvlatinacr.m3u
+#EXTM3U 
+#EXTINF://tvlatinacr.m3u
+#https-raw-live_online-tvlatinacr.m3u
+
