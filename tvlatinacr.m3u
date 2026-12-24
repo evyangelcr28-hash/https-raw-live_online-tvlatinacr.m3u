@@ -1,9 +1,9 @@
 #EXTM3U #EXTINF:-IPTV LATINA CR PREMIUM OFICIAL 
 #http://tv.latinacr.com.es/
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxFSfrSMFNTKD4hu4jAlqWQINHcAgBBVS4P7gEO-5dbQ&s",RETROXTV 4K
-https://183.giatvcdn.com/giatv/giatv-tvtvtv/tvtvtv/chunks.m3u8
+
 #EXTINF:-1 tvg-logo="https://img1.wsimg.com/isteam/ip/c40b8a40-b6ac-42e7-ba6f-6f4d38886017/3.png",RETROXTV PLUS 4K
-https://183.giatvcdn.com/giatv/giatv-retroxmusictv/retroxmusictv/chunks.m3u8
+
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYOeZM3v37Sjkd0n248IJZ510hX1F-EHeGHqBFZwCN0g1T6JMB2p93w3o&s=10",CANAL 7 CR HD
 http://201.207.54.159:8000/play/a09l/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBSD5Z6qedGz0NaaTFexQBH4cFzRDNWUfWNRtIFG0RwqqebDwNyAbzsQFGiBNvlotQBqdF3M3HpxDy81HyIHiQOSkK9-2DieG2T97El1Q&s=10",CANAL 8 MULTIMEDIOS HD
@@ -21,7 +21,7 @@ http://191.102.39.254:5000/live/5up3r5/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/q-ImVW8iRNA/maxresdefault.jpg",AMC SERIES HD 
 #http://138.121.15.230:9002/AMC/index.m3u8
 http://45.171.64.30:6060/play/a005/index.m3u8
-#EXTINF:-1 tvg-logo="",TVMAX PAN
+#EXTINF:-1, tvg-logo="",TVMAX PAN
 http://186.33.57.100:8000/play/a27a/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNbypCEEvqog7hDyR4_wJMI3Hs1rSGVttsHDP_Ag6VjA&s=10",TLN HD 
 http://138.121.15.230:9002/TELENOVELAS/index.m3u8
